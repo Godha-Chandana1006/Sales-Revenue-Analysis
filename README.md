@@ -154,15 +154,7 @@ The dashboard can help identify:
 
 Actual findings should be added after analyzing the dataset.
 
-## 📸 Dashboard Screenshots
 
-Add your dashboard screenshots to the `Screenshots` folder.
-
-Example:
-
-```markdown
-![Sales Dashboard](Screenshots/dashboard.png)
-```
 
 ## 🔮 Future Enhancements
 
